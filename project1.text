@@ -1,0 +1,10 @@
+Insure that GitHub Plugin is installed under- Manage Jenkins > Manage Plugins > Installed search for git.
+If not installed move to Available Tab and search for git and install it.
+Configure Java, GitHub and Maven for Jenkins
+Navigate to Manage Jenkins > Global Tool Configuration > Under JDK section provide Name and path to JAVA_HOME,
+in same way for Git provide Git Name and path to Git executable, same in case of Maven provide Name and MAVEN_HOME as in below images
+Insure that GitHub Plugin is installed under- Manage Jenkins > Manage Plugins > Installed search for git.
+If not installed move to Available Tab and search for git and install it.
+Configure Java, GitHub and Maven for Jenkins
+Navigate to Manage Jenkins > Global Tool Configuration > Under JDK section provide Name and path to JAVA_HOME,
+in same way for Git provide Git Name and path to Git executable, same in case of Maven provide Name and MAVEN_HOME as in below images

@@ -1,3 +1,7 @@
+
+CHANGE GITHUB2
+
+
 Insure that GitHub Plugin is installed under- Manage Jenkins > Manage Plugins > Installed search for git.
 If not installed move to Available Tab and search for git and install it.
 Configure Java, GitHub and Maven for Jenkins
